@@ -2,7 +2,7 @@
 <h3 align="center">A passionate developer from Taiwan</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=eddielin0926&label=Profile%20views&color=0e75b6&style=flat" alt="eddielin0926" /> </p>
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1)](https://git-wrapped.com/profiles/eddielin0926?theme=1)
 - 🔭 I’m currently working on [Kaggle Plus](https://github.com/eddielin0926/kaggle-plus)
 
 - 🌱 I’m currently learning **Rust**
@@ -29,3 +29,7 @@
 <a href="https://codeforces.com/profile/eddielin0926" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="eddielin0926" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/eddielin0926" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="eddielin0926" height="30" width="40" /></a>
 </p>
+
+<br/>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1)](https://git-wrapped.com/profiles/eddielin0926?theme=1)
