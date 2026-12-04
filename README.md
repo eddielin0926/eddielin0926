@@ -2,7 +2,7 @@
 <h3 align="center">A passionate developer from Taiwan</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=eddielin0926&label=Profile%20views&color=0e75b6&style=flat" alt="eddielin0926" /> </p>
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1)](https://git-wrapped.com/profiles/eddielin0926?theme=1)
+
 - 🔭 I’m currently working on [Kaggle Plus](https://github.com/eddielin0926/kaggle-plus)
 
 - 🌱 I’m currently learning **Rust**
