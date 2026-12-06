@@ -32,4 +32,10 @@
 
 <br/>
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1)](https://git-wrapped.com/profiles/eddielin0926?theme=1)
+<a href="https://git-wrapped.com/2026/eddielin0926">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1" />
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=eddielin0926&theme=1" alt="@eddielin0926's GitHub Wrapped 2026" width="600" />
+  </picture>
+</a>
